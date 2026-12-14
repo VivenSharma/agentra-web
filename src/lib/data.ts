@@ -449,6 +449,29 @@ export const solutionDetail: Record<
 // Write-ups are Marketing's; questions are from the video's own captions.
 export const podcasts = [
   {
+    slug: "vishal-lakhanpal-part-3",
+    episode: "Part 3",
+    title: "Introducing Agentra: Vishal Lakhanpal",
+    writeUp: [
+      "The third part of our Introducing Agentra series, Freight Bill Audit and Payment. Vishal Lakhanpal, Director, MEA, joins host Inderpreet to explain where agentic AI makes a difference in a process most companies can still only sample-check.",
+      "He walks through the billing errors that typically hide in freight invoices, what a controlled seven-step process looks like from ingestion to payment, why the work can start with fragmented invoice data, and why freight audit is often where companies begin with agentic AI.",
+    ],
+    tagline: "The approach removes repetitive checking, not accountability.",
+    duration: "5 min",
+    video: "/podcasts/vishal-lakhanpal-part-3.mp4",
+    poster: "/podcasts/vishal-lakhanpal-part-3-poster.jpg",
+    questions: [
+      "Where does agentic AI make a difference?",
+      "What kinds of errors are typically hidden there?",
+      "What would a controlled process look like?",
+      "What happens to invoices that match correctly?",
+      "Does the company need perfectly standardized invoice data before it can begin?",
+      "Does that improve more than cost recovery?",
+      "Where is human judgment still important?",
+      "What is the larger strategic shift?",
+    ],
+  },
+  {
     slug: "vishal-lakhanpal-part-2",
     episode: "Part 2",
     title: "Introducing Agentra: Vishal Lakhanpal",
