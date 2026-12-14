@@ -42,6 +42,7 @@ const routes: {
   { path: "/trust", priority: 0.7, freq: "monthly" },
   { path: "/resources/events", priority: 0.6, freq: "monthly" },
   { path: "/resources/podcasts", priority: 0.6, freq: "monthly" },
+  { path: "/resources/blog/measure-roi-agentic-ai-supply-chain", priority: 0.6, freq: "monthly" },
   { path: "/resources/blog/agentic-ai-vs-traditional-automation-supply-chain", priority: 0.6, freq: "monthly" },
   { path: "/resources/blog/po-execution-automation-erp-logistics", priority: 0.6, freq: "monthly" },
   { path: "/resources/blog/dc-network-transition-open-pos", priority: 0.6, freq: "monthly" },
