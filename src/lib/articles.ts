@@ -56,6 +56,7 @@ const fresh = (name: string) => `/blog/daily-demand-sensing-store-replenishment/
 const audit = (name: string) => `/blog/freight-bill-auditing-india/${name}.jpg`;
 const sop = (name: string) => `/blog/continuous-sop-consumer-electronics/${name}.jpg`;
 
+const agentvs = (name: string) => `/blog/agentic-ai-vs-traditional-automation-supply-chain/${name}.jpg`;
 const poexec = (name: string) => `/blog/po-execution-automation-erp-logistics/${name}.jpg`;
 const po = (name: string) => `/blog/dc-network-transition-open-pos/${name}.jpg`;
 const hil = (name: string) => `/blog/human-in-the-loop-ai-supply-chain/${name}.jpg`;
@@ -64,6 +65,145 @@ const medtech = (name: string) => `/blog/medtech-supply-chain-exceptions/${name}
 const launch = (name: string) => `/blog/instrument-launch-logistics/${name}.jpg`;
 
 export const articles: Article[] = [
+  {
+    slug: "agentic-ai-vs-traditional-automation-supply-chain",
+    solutions: ["orchestration"],
+    title: "Agentic AI vs Traditional Automation in Supply Chain Operations",
+    seoTitle: "Agentic AI vs Traditional Automation in Supply Chains",
+    description:
+      "Explore traditional supply chain automation vs agentic AI, their key differences, limitations and where AI agents deliver additional operational value.",
+    dek: "Explore traditional supply chain automation vs agentic AI, their key differences, limitations and where AI agents deliver additional operational value.",
+    readMins: 8,
+    cover: {
+      src: agentvs("cover"),
+      alt: "Isometric supply network: the main supplier's route to the factory turns red and breaks with a stalled truck, while an agent hub above the factory coordinates two new purple routes bringing trucks from a distribution centre and an alternate supplier.",
+      width: 2400,
+      height: 1350,
+    },
+    body: [
+      { type: "p", text: "**What happens when a highly automated supply chain encounters a problem its existing rules were not designed to handle?**" },
+      { type: "p", text: "**Traditional supply chain automation** can process purchase orders, trigger shipment notifications and flag inventory shortages. Yet, resolving unexpected disruptions may still require teams to investigate operational dependencies, evaluate alternatives and coordinate corrective actions." },
+      { type: "p", text: "This is where the distinction between traditional automation and agentic AI becomes important: executing predefined tasks versus determining how to respond to changing operational conditions." },
+      { type: "p", text: "But where does agentic AI offer additional value, and where is traditional automation still the better choice?" },
+
+      { type: "h2", text: "Agentic AI vs traditional automation: What actually changes?" },
+      { type: "p", text: "Both traditional automation and agentic AI can execute complex tasks. The difference lies in how they determine what to do next." },
+      { type: "p", text: "Traditional supply chain automation operates through configured rules, workflows and algorithms. Agentic AI introduces [contextual reasoning, adaptability and goal-driven decision-making](https://www.mckinsey.com/capabilities/operations/our-insights/when-can-ai-make-good-decisions-the-rise-of-ai-corporate-citizens), enabling agents to dynamically determine their course of action within defined boundaries." },
+      {
+        type: "table",
+        head: ["Dimension", "Traditional automation", "Agentic AI"],
+        rows: [
+          ["Decision logic", "Applies configured rules and algorithms.", "Selects actions based on context and objectives."],
+          ["Adaptability", "Responds through configured mechanisms.", "Can reassess its approach as conditions change."],
+          ["Operational context", "Uses defined data inputs.", "Can dynamically retrieve relevant information."],
+          ["Execution", "Follows configured workflows.", "Can determine and coordinate authorised action sequences."],
+          ["Human involvement", "People configure workflows and exception-handling mechanisms.", "People define objectives, permissions and oversight requirements."],
+        ],
+      },
+      { type: "p", text: "However, traditional automation can also handle complex decisions and resolve exceptions. If it can already do so, what justifies introducing agentic AI?" },
+
+      { type: "h2", text: "If traditional automation can do the same job, why do we need agentic AI?" },
+      { type: "p", text: "**Traditional supply chain automation** can handle complex workflows, evaluate alternatives and resolve exceptions. The case for **agentic AI in supply chain operations** emerges when the steps required to resolve a problem vary considerably from one situation to another." },
+      { type: "h3", text: "When expanding automation requires additional configuration" },
+      { type: "p", text: "Traditional automation requires development teams to explicitly define the rules, conditions and decision logic governing operational responses." },
+      { type: "p", text: "As supply chains expand across suppliers, markets and product categories, new operational scenarios emerge. Accommodating these scenarios may require additional configuration, development and testing." },
+      { type: "p", text: "Agentic AI reduces the need to explicitly programme every possible decision path by enabling agents to dynamically select investigation steps and actions within established business constraints." },
+      { type: "h3", text: "When the investigation path is not known in advance" },
+      { type: "p", text: "A delayed shipment may result from production constraints, carrier unavailability or customs clearance issues. Each cause requires a different investigation and response." },
+      { type: "p", text: "In **supply chain exception management**, AI agents can [dynamically retrieve relevant information](https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/building-the-foundations-for-agentic-ai-at-scale), select appropriate tools and determine subsequent investigation steps based on their findings." },
+      { type: "h3", text: "When operational conditions change during execution" },
+      { type: "p", text: "An alternative supplier may confirm availability in the morning but withdraw its commitment by the afternoon. A previously feasible decision may no longer be viable." },
+      { type: "p", text: "Agentic systems support **dynamic decision-making** by [monitoring outcomes and adapting their actions](https://www.mckinsey.com/capabilities/operations/our-insights/operations-blog/delivering-the-agentic-supply-chain) as new information becomes available. This allows them to reassess alternatives within established operational and financial boundaries." },
+      { type: "h3", text: "When decisions depend on unstructured information" },
+      { type: "p", text: "Critical supply chain information often resides in supplier emails, contracts and carrier communications. While generative AI can extract insights from **unstructured data**, agentic AI can go further by determining what actions those insights necessitate." },
+      { type: "p", text: "For example, an agent interpreting a supplier's partial delivery confirmation could check production requirements, assess material shortages and evaluate alternative sourcing options." },
+      { type: "h3", text: "When past decisions can inform future responses" },
+      { type: "p", text: "Resolving an exception generates valuable operational knowledge. However, incorporating that knowledge into traditional rule-based workflows may require changes to existing rules or decision logic." },
+      { type: "p", text: "When equipped with memory and feedback mechanisms, AI agents can retrieve historical decisions, human corrections and operational outcomes to inform their responses to similar situations." },
+      { type: "p", text: "This enables agents to leverage accumulated operational knowledge without requiring every lesson to be translated into a new workflow." },
+      { type: "quote", text: "The value of agentic AI, therefore, lies not simply in automating more tasks, but in extending automation to situations where the response itself needs to be determined dynamically." },
+
+      { type: "h2", text: "Same supply chain disruption, two different approaches" },
+      { type: "p", text: "A manufacturer needs 10,000 components for an upcoming production run. Only 4,000 are available, and the supplier has delayed the remaining 6,000." },
+      { type: "figure", src: agentvs("same-disruption-two-approaches"), alt: "The same maze solved two ways: traditional automation follows a predefined path into a dead end and escalates to a planner, while agentic AI tests branches and finds a route through an inventory transfer, an alternate supplier and a rescheduled run, with planner approval.", width: 2400, height: 1350 },
+      { type: "p", text: "How would the two approaches handle this **supply chain disruption**?" },
+      { type: "h3", text: "How traditional automation handles a supplier delay" },
+      { type: "p", text: "**Traditional supply chain automation** can update the delivery date, flag the material shortage and check alternative suppliers through configured workflows." },
+      { type: "p", text: "If no alternative meets the predefined conditions, the system may escalate the exception to a planner for further investigation." },
+      { type: "h3", text: "How agentic AI handles the same disruption" },
+      { type: "p", text: "An appropriately configured AI agent could assess inventory across warehouses, production schedules, alternative supplier capacity and customer commitments." },
+      { type: "p", text: "Rather than relying on a fixed investigation path, it could evaluate a combination of partial sourcing, inventory transfers and production rescheduling. It could then recommend or execute an authorised response and reassess it if conditions change." },
+      { type: "p", text: "The distinction is not whether both approaches can resolve the disruption, but how much of the resolution process must be defined in advance." },
+
+      { type: "h2", text: "When should you use traditional automation and when should you use agentic AI?" },
+      { type: "p", text: "The question is not which technology is more advanced, but which is better suited to the operational problem." },
+      { type: "p", text: "When evaluating **agentic AI vs traditional automation**, organisations should consider [the nature, variability and requirements of each workflow](https://www.mckinsey.com/capabilities/quantumblack/our-insights/one-year-of-agentic-ai-six-lessons-from-the-people-doing-the-work)." },
+      { type: "p", text: "The following decision matrix provides a practical starting point." },
+      {
+        type: "table",
+        head: ["Decision factor", "Traditional automation", "Consider agentic AI when"],
+        rows: [
+          ["Process predictability", "Stable, repeatable workflows", "Execution paths frequently vary"],
+          ["Decision complexity", "Well-defined decision logic", "Investigation and action paths vary with context"],
+          ["Operational dependencies", "Established system and process dependencies", "Changing dependencies require dynamic coordination"],
+          ["Financial and operational risk", "Strict, deterministic execution is required", "Contextual assessment adds value, with appropriate controls"],
+          ["Implementation and execution costs", "Existing automation delivers sufficient value", "Expected incremental benefits justify additional costs"],
+        ],
+      },
+      { type: "quote", text: "Agentic AI adoption should be driven by operational requirements and measurable business value, rather than technological capability alone." },
+      { type: "figure", src: agentvs("automation-task-map"), alt: "Chart placing supply chain tasks by how much the response varies and how much context the decision needs: invoice matching and PO generation suit traditional automation, while supplier delay resolution and disruption rerouting suit agentic AI.", width: 2400, height: 1350 },
+
+      { type: "h2", text: "How agentic AI complements existing supply chain automation" },
+      { type: "p", text: "Does adopting **agentic AI in supply chain management** mean replacing existing automation? Not necessarily. Both approaches can work together, leveraging their respective strengths." },
+      { type: "h3", text: "Automate what is predictable" },
+      { type: "p", text: "**Rule-based automation** remains suitable for repeatable tasks such as invoice matching, purchase order generation and shipment status updates, where business rules are well defined." },
+      { type: "h3", text: "Build on existing optimisation capabilities" },
+      { type: "p", text: "Existing **supply chain optimisation** engines can continue to calculate production schedules, inventory allocations and transport routes. AI agents can invoke these engines and use their outputs to inform subsequent decisions." },
+      { type: "h3", text: "Orchestrate what requires dynamic decisions" },
+      { type: "p", text: "AI agents can extend **supply chain orchestration** by connecting information across systems, selecting appropriate tools, evaluating alternatives and coordinating authorised actions." },
+      { type: "p", text: "The objective is not to replace existing automation, but to extend its capabilities." },
+
+      { type: "h2", text: "How to determine whether agentic AI delivers additional value" },
+      { type: "p", text: "Faster decisions do not necessarily translate into better business outcomes. To assess the **ROI of agentic AI**, organisations should compare performance against their existing **supply chain automation** baseline." },
+      { type: "p", text: "Seven metrics can help evaluate its incremental value." },
+      {
+        type: "table",
+        head: ["Performance metric", "What to measure"],
+        rows: [
+          ["Exception resolution rate", "Percentage of exceptions successfully resolved"],
+          ["Decision-to-action time", "Time between decision approval and action initiation"],
+          ["Manual intervention rate", "Percentage of cases requiring human intervention"],
+          ["Cost per resolved exception", "Total resolution cost, including technology and human effort"],
+          ["Decision accuracy", "Percentage of decisions meeting predefined correctness criteria"],
+          ["Policy compliance", "Percentage of actions adhering to business rules"],
+          ["Workflow maintenance effort", "Time and resources required to maintain and modify workflows"],
+        ],
+      },
+      { type: "p", text: "Comparing these **supply chain performance metrics** under comparable operating conditions helps establish whether agentic AI delivers sufficient additional value to justify its adoption." },
+
+      { type: "h2", text: "How Agentra extends existing supply chain automation" },
+      { type: "p", text: "What if organisations could introduce agentic capabilities without replacing the systems they already rely on?" },
+      { type: "p", text: "Agentra, an **agentic AI platform for supply chain management**, extends existing automation through five capabilities:" },
+      {
+        type: "list",
+        items: [
+          "**Enterprise integration:** Connects with existing ERP, planning and execution systems through 1,000+ connectors.",
+          "**Business context:** Uses an ontology layer to establish relationships between business entities, processes and operational data.",
+          "**Supply chain orchestration:** Coordinates decisions and authorised actions across connected systems.",
+          "**Governed autonomy:** Supports different levels of autonomy through Suggest, Co-pilot and Autopilot modes.",
+          "**Human oversight:** Maintains control through configurable guardrails, approval mechanisms and audit trails.",
+        ],
+      },
+      { type: "p", text: "Existing automation continues to handle established workflows, while agents extend its capabilities where contextual reasoning and dynamic coordination are required." },
+
+      { type: "h2", text: "Conclusion: Automate what is predictable. Orchestrate what is dynamic" },
+      { type: "p", text: "The discussion around **agentic AI vs traditional automation** is not about replacing one technology with another. It is about recognising where each delivers greater value." },
+      { type: "p", text: "Traditional automation remains valuable for established workflows, while agentic AI can extend **supply chain automation** to situations that require contextual reasoning and dynamic coordination." },
+      { type: "p", text: "The question for supply chain leaders is no longer simply what can be automated, but where greater autonomy can deliver measurable business value." },
+      { type: "p", text: "**Agents that act. People in command.**" },
+      { type: "cta", text: "**[Discover where agentic AI can extend your existing supply chain automation.](/contact)**" },
+    ],
+  },
   {
     slug: "po-execution-automation-erp-logistics",
     solutions: ["execution"],
